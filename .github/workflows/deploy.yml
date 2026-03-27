@@ -34,6 +34,9 @@ jobs:
       - name: Build โปรเจกต์
         run: pnpm run build
 
+      - name: สร้างไฟล์ 404.html สำหรับ SPA fallback
+        run: cp dist/index.html dist/404.html
+
       - name: ตั้งค่า GitHub Pages
         uses: actions/configure-pages@v4
 
