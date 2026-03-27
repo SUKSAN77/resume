@@ -1,0 +1,48 @@
+name: Deploy Static Site (pnpm)
+
+on:
+  push:
+    branches: ["main"] # เปลี่ยนเป็นชื่อ branch หลักของคุณ (เช่น master)
+
+# กำหนดสิทธิ์ให้ Action สามารถเขียนข้อมูลลง GitHub Pages ได้
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: ติดตั้ง pnpm
+        uses: pnpm/action-setup@v3
+        with:
+          version: 9 # หรือระบุเวอร์ชันที่คุณใช้
+
+      - name: ติดตั้ง Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: 'pnpm' # เปิดใช้งาน Cache ของ pnpm อัตโนมัติ
+
+      - name: ติดตั้ง Dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build โปรเจกต์
+        run: pnpm run build
+
+      - name: ตั้งค่า GitHub Pages
+        uses: actions/configure-pages@v4
+
+      - name: อัปโหลดไฟล์ที่ Build เสร็จแล้ว
+        uses: actions/upload-pages-artifact@v3
+        with:
+          # ตรวจสอบชื่อโฟลเดอร์ Build ของคุณ (ปกติคือ dist หรือ build)
+          path: './dist' 
+
+      - name: Deploy ไปที่ GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
