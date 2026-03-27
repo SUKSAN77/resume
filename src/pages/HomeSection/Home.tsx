@@ -15,14 +15,14 @@ const Home = () => {
   return (
     <div id="home">
       <AnimateBackground />
-      <section className="min-h-screen flex items-center justify-center relative overflow-hidden ">
-        <div className="space-y-6 flex flex-col ">
+      <section className="min-h-screen flex items-center justify-center relative overflow-hidden px-4 pt-20 sm:px-6 lg:px-8">
+        <div className="space-y-6 flex flex-col w-full max-w-6xl">
           <div>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
-              className="text-blue-400 text-xl mb-4 flex items-center gap-2"
+              className="text-blue-400 text-base sm:text-xl mb-4 flex items-center gap-2"
             >
               <span className="w-12 h-px bg-blue-400" />
               Hi, I'm SUKSAN M.
@@ -31,7 +31,7 @@ const Home = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
-              className="text-9xl font-bold bg-linear-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent tracking-widest"
+              className="text-5xl sm:text-7xl lg:text-9xl font-bold bg-linear-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent tracking-wide sm:tracking-wider lg:tracking-widest break-words"
             >
               FULL STACK
             </motion.h1>
@@ -39,7 +39,7 @@ const Home = () => {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3 }}
-              className="text-8xl font-bold bg-linear-to-r tracking-widest"
+              className="text-4xl sm:text-6xl lg:text-8xl font-bold bg-linear-to-r tracking-wide sm:tracking-wider lg:tracking-widest break-words"
             >
               DEVELOPER
             </motion.h1>
@@ -50,7 +50,7 @@ const Home = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4 }}
           >
-            <p className="text-white/80 max-w-148">
+            <p className="text-white/80 max-w-2xl text-sm sm:text-base">
               {`I’m a fourth-year Computer Science student at Ramkhamhaeng
                 University and a self-taught full-stack developer. I build
                 real-world applications using React and backend technologies,
@@ -83,7 +83,7 @@ const Home = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.7 }}
-            className="flex gap-4"
+            className="flex flex-wrap gap-4"
           >
             <a
               href="https://github.com/SUKSAN77"
@@ -117,9 +117,9 @@ const Home = () => {
 const AnimateBackground = () => {
   return (
     <div className="absolute inset-0 overflow-hidden">
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse" />
+      <div className="absolute top-1/4 left-1/4 w-56 h-56 sm:w-80 sm:h-80 lg:w-96 lg:h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse" />
       <div
-        className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl animate-pulse"
+        className="absolute bottom-1/4 right-1/4 w-56 h-56 sm:w-80 sm:h-80 lg:w-96 lg:h-96 bg-purple-500/10 rounded-full blur-3xl animate-pulse"
         style={{ animationDelay: "1s" }}
       />
     </div>

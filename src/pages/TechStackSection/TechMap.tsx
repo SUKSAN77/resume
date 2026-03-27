@@ -9,11 +9,11 @@ interface TechMapProps {
 const TechMap = ({ category, techs, categoryIndex }: TechMapProps) => {
   return (
     <div>
-      <h3 className="text-xl font-semibold text-slate-300 mb-6 flex items-center gap-3">
+      <h3 className="text-lg sm:text-xl font-semibold text-slate-300 mb-5 sm:mb-6 flex items-center gap-3">
         <span className="w-2 h-2 bg-blue-400 rounded-full" />
         {category}
       </h3>
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
         {techs.map((tech, index) => (
           <motion.div
             key={tech.name}
@@ -30,9 +30,9 @@ const TechMap = ({ category, techs, categoryIndex }: TechMapProps) => {
                 backgroundImage: `linear-gradient(to right, var(--tw-gradient-stops))`,
               }}
             />
-            <div className="p-6 bg-slate-800/50 border border-slate-700/50 rounded-xl hover:border-blue-400/50 transition-all text-center">
+            <div className="p-4 sm:p-6 bg-slate-800/50 border border-slate-700/50 rounded-xl hover:border-blue-400/50 transition-all text-center min-h-[88px] sm:min-h-[112px] flex items-center justify-center">
               <div
-                className={`text-lg font-semibold bg-linear-to-r ${tech.color} bg-clip-text text-transparent group-hover:scale-110 transition-transform inline-block`}
+                className={`text-sm sm:text-lg font-semibold bg-linear-to-r ${tech.color} bg-clip-text text-transparent group-hover:scale-110 transition-transform inline-block`}
               >
                 {tech.name}
               </div>

@@ -58,7 +58,7 @@ export function Projects() {
   return (
     <section
       id="projects"
-      className="px-6 py-16 lg:px-8 lg:min-h-screen lg:flex lg:items-center bg-slate-900/50"
+      className="px-4 py-16 sm:px-6 lg:px-8 lg:min-h-screen lg:flex lg:items-center bg-slate-900/50"
     >
       <div className="max-w-6xl mx-auto w-full">
         <motion.div
@@ -78,7 +78,7 @@ export function Projects() {
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
           {projects.map((project, index) => (
             <ProjectCard key={project.title} project={project} index={index} />
           ))}

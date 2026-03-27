@@ -5,7 +5,7 @@ export function ContractPage() {
   return (
     <section
       id="contract"
-      className="px-6 py-16 lg:px-8 lg:min-h-screen lg:flex lg:items-center bg-linear-to-b from-slate-950 via-slate-900 to-slate-950"
+      className="px-4 py-16 sm:px-6 lg:px-8 lg:min-h-screen lg:flex lg:items-center bg-linear-to-b from-slate-950 via-slate-900 to-slate-950"
     >
       <div className="max-w-4xl mx-auto">
         <motion.div
@@ -27,7 +27,7 @@ export function ContractPage() {
           transition={{ duration: 0.5 }}
           className="mb-8"
         >
-          <h3 className="text-xl md:text-4xl font-bold mb-4">
+          <h3 className="text-2xl md:text-4xl font-bold mb-4">
             Let's Work Together
           </h3>
           <p className="text-slate-300 leading-relaxed max-w-2xl">

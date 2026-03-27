@@ -24,7 +24,7 @@ export function TechStack() {
   };
 
   return (
-    <section id="tech" className="py-24 px-6 lg:px-8 bg-slate-950">
+    <section id="tech" className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-950">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -36,7 +36,7 @@ export function TechStack() {
             Tech Stack
           </h2>
           <div className="w-20 h-1 bg-linear-to-r from-blue-400 to-purple-400 mx-auto mb-4" />
-          <p className="text-center text-slate-400 mb-16 max-w-2xl mx-auto">
+          <p className="text-center text-slate-400 mb-12 sm:mb-16 max-w-2xl mx-auto text-sm sm:text-base">
             Technologies I use to build robust, scalable applications
           </p>
         </motion.div>

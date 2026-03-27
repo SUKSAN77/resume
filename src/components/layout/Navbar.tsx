@@ -62,9 +62,10 @@ const Navbar = () => {
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
-              className="text-xl font-bold bg-linear-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent"
+              className="text-xl font-bold bg-linear-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent cursor-pointer"
+              onClick={() => scrollToSection("#home")}
             >
-              SUKSAN M.
+              SUKSAN.dev
             </motion.div>
 
             {/* Desktop Navigation */}
@@ -87,10 +88,27 @@ const Navbar = () => {
             <button
               className="md:hidden text-slate-300"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              aria-label="Toggle navigation menu"
             >
               {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
           </div>
+
+          {mobileMenuOpen && (
+            <div className="md:hidden pb-4">
+              <div className="rounded-xl border border-slate-700/70 bg-slate-900/95 p-2">
+                {navItems.map((item) => (
+                  <button
+                    key={item.name}
+                    onClick={() => scrollToSection(item.href)}
+                    className="w-full text-left px-3 py-2 rounded-lg text-slate-200 hover:text-blue-300 hover:bg-slate-800 transition-colors"
+                  >
+                    {item.name}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </div>
     </motion.nav>

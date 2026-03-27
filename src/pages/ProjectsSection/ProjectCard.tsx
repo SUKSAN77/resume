@@ -43,7 +43,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
       whileHover={{ y: -6 }}
       className="group h-full"
     >
-      <div className="h-full rounded-2xl border border-slate-700/60 bg-slate-800/40 p-5 transition-all duration-300 group-hover:border-blue-400/60 group-hover:shadow-[0_20px_60px_-25px_rgba(56,189,248,0.45)]">
+      <div className="h-full rounded-2xl border border-slate-700/60 bg-slate-800/40 p-4 sm:p-5 transition-all duration-300 group-hover:border-blue-400/60 group-hover:shadow-[0_20px_60px_-25px_rgba(56,189,248,0.45)]">
         <div className="flex items-start justify-between gap-4 mb-3">
           <h3 className="text-xl font-semibold text-slate-100 leading-tight">
             {project.title}
@@ -73,12 +73,12 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           ))}
         </div>
 
-        <div className="flex flex-wrap gap-3">
+        <div className="flex flex-wrap gap-2 sm:gap-3 mt-auto">
           {project.moreUrl && (
             <Link
               to={project.moreUrl}
               target="_blank"
-              className="inline-flex items-center self-end gap-2 text-sm font-semibold px-4 py-2 rounded-lg border border-slate-500/70 bg-transparent text-slate-200 hover:bg-slate-700/50 hover:text-white transition-colors"
+              className="inline-flex items-center justify-center gap-2 text-sm font-semibold px-3 sm:px-4 py-2 rounded-lg border border-slate-500/70 bg-transparent text-slate-200 hover:bg-slate-700/50 hover:text-white transition-colors w-full sm:w-auto"
             >
               {getButtonLabel({
                 ...project,
@@ -93,7 +93,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
               to={project.demoUrl}
               target={project.isBlankDemo ? "_blank" : undefined} 
               rel="noopener noreferrer"
-              className="inline-flex items-center self-end gap-2 text-sm font-semibold px-4 py-2 rounded-lg bg-blue-500 hover:bg-blue-400 text-white transition-colors"
+              className="inline-flex items-center justify-center gap-2 text-sm font-semibold px-3 sm:px-4 py-2 rounded-lg bg-blue-500 hover:bg-blue-400 text-white transition-colors w-full sm:w-auto"
             >
               {getButtonLabel(project)}
               <ArrowUpRight size={16} />
