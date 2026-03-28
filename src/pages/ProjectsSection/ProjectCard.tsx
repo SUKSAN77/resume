@@ -1,4 +1,10 @@
-import { ArrowUpRight, ExternalLink } from "lucide-react";
+import {
+  ArrowUpRight,
+  Boxes,
+  Briefcase,
+  Cog,
+  Waypoints,
+} from "lucide-react";
 import { motion } from "motion/react";
 import { Link } from "react-router-dom";
 
@@ -19,6 +25,25 @@ type ProjectCardProps = {
   project: Project;
   index: number;
 };
+
+function renderProjectIcon(title: string) {
+  const className =
+    "w-4 h-4 text-slate-300 group-hover:text-blue-300 transition-colors";
+
+  if (title === "Inspection System") {
+    return <Waypoints className={className} />;
+  }
+
+  if (title === "Design Patterns Playground") {
+    return <Boxes className={className} />;
+  }
+
+  if (title === "Quotation App") {
+    return <Cog className={className} />;
+  }
+
+  return <Briefcase className={className} />;
+}
 
 function getButtonLabel(project: Project) {
   if (project.buttonLabel) {
@@ -45,13 +70,14 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
     >
       <div className="h-full rounded-2xl border border-slate-700/60 bg-slate-800/40 p-4 sm:p-5 transition-all duration-300 group-hover:border-blue-400/60 group-hover:shadow-[0_20px_60px_-25px_rgba(56,189,248,0.45)]">
         <div className="flex items-start justify-between gap-4 mb-3">
-          <h3 className="text-xl font-semibold text-slate-100 leading-tight">
-            {project.title}
-          </h3>
-          <ExternalLink
-            className="text-slate-500 group-hover:text-blue-300 transition-colors"
-            size={20}
-          />
+          <div className="flex items-center gap-3">
+            <span className="w-9 h-9 rounded-lg border border-slate-600/80 bg-slate-900/70 flex items-center justify-center group-hover:border-blue-300/60 group-hover:bg-slate-900 transition-colors shrink-0">
+              {renderProjectIcon(project.title)}
+            </span>
+            <h3 className="text-xl font-semibold text-slate-100 leading-tight">
+              {project.title}
+            </h3>
+          </div>
         </div>
 
         <p className="text-slate-300 leading-relaxed mb-5 text-sm">
