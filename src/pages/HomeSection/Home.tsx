@@ -18,7 +18,7 @@ const Home = () => {
     <div id="home">
       <AnimateBackground />
       <section className="min-h-screen flex items-center justify-center relative overflow-hidden px-4 pt-20 sm:px-6 lg:px-8">
-        <div className="w-full max-w-7xl grid lg:grid-cols-[420px_1fr] gap-10 lg:gap-16 items-center ">
+        <div className=" max-w-7xl grid lg:grid-cols-[420px_1fr] gap-10 lg:gap-16 items-center justify-center">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
