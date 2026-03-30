@@ -33,7 +33,8 @@ const projects: Project[] = [
     stack: ["Next.js", "React + TypeScript", "Tailwind CSS"],
     buttonLabel: "View GitHub",
     demoUrl: "https://github.com/SUKSAN77/Equipment-Management-System-Frontend",
-    moreUrl: "https://1drv.ms/b/c/e3fbec543ff7dd7c/IQAUdJruJ_hFQLF24qfCoA7QAU4Yzwnn1ahDqWTHMGhP8kA?e=HE6T53",
+    moreUrl:
+      "https://1drv.ms/b/c/e3fbec543ff7dd7c/IQAUdJruJ_hFQLF24qfCoA7QAU4Yzwnn1ahDqWTHMGhP8kA?e=HE6T53",
     buttonMoreLabel: "View Report",
     isBlankDemo: true,
   },
@@ -69,12 +70,13 @@ export function Projects() {
           className="mb-10"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
-            Featured Projects
+            My Exeperience in Projects
           </h2>
           <div className="w-20 h-1 bg-linear-to-r from-blue-400 to-purple-400 mx-auto mb-4" />
           <p className="text-center text-slate-400 max-w-2xl mx-auto">
-            Selected projects focused on practical systems, maintainable
-            architecture, and production-ready delivery.
+            Here are some of the projects I have worked on, showcasing my skills
+            in software development, design patterns, and full-stack
+            architecture.
           </p>
         </motion.div>
 

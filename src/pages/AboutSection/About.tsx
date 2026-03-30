@@ -51,7 +51,7 @@ export function About() {
               design to support myself while developing my professional skills.
             </p>
             <p className=" text-slate-300 leading-relaxed">
-              However, my true goal has always been to become a programmer. I
+              However, my goal has always been to become a programmer. I
               started learning programming independently to build a solid
               foundation in software development while saving money to pursue a
               university degree.
