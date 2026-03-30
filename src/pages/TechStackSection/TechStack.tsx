@@ -10,7 +10,7 @@ export function TechStack() {
       { name: "Tailwind CSS", color: "from-cyan-400 to-teal-500" },
     ],
     Backend: [
-      { name: "Express (TypeScript)", color: "from-cyan-400 to-blue-400" },
+      { name: "Express", color: "from-cyan-400 to-blue-400" },
       { name: "REST API", color: "from-green-400 to-emerald-500" },
       { name: "PostgreSQL", color: "from-blue-500 to-indigo-600" },
       { name: "MySQL", color: "from-orange-400 to-amber-500" },

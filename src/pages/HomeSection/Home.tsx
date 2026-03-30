@@ -2,6 +2,7 @@ import Github from "@/components/icons/Github";
 import Linkedin from "@/components/icons/Linkedin";
 import { Button } from "@/components/ui/button";
 import profileImage from "@/assets/meeiei.png";
+import resumePdf from "@/assets/RESUME_SUKSAN_MAHANIYOM.pdf";
 import { ArrowRight, Download, Mail } from "lucide-react";
 import { motion } from "motion/react";
 
@@ -91,16 +92,12 @@ const Home = () => {
                 View Projects
                 <ArrowRight size={20} />
               </Button>
-              <a
-                href="https://canva.link/bu2eh83hgbixeir"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Button className="px-6 py-3 border border-slate-600 hover:border-blue-400 text-slate-300 hover:text-blue-400 rounded-lg flex items-center gap-2 transition-all cursor-pointer hover:scale-105">
+              <Button asChild className="px-6 py-3 border border-slate-600 hover:border-blue-400 text-slate-300 hover:text-blue-400 rounded-lg flex items-center gap-2 transition-all cursor-pointer hover:scale-105">
+                <a href={resumePdf} download="RESUME_SUKSAN_MAHANIYOM.pdf">
                   <Download size={20} />
                   Download Resume
-                </Button>
-              </a>
+                </a>
+              </Button>
             </motion.div>
 
             <motion.div
