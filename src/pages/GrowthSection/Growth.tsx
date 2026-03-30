@@ -93,7 +93,7 @@ export function Growth() {
                 className="p-6 bg-slate-800/50 border border-slate-700/50 rounded-2xl hover:border-blue-400/50 transition-all group"
               >
                 <div className="flex items-start gap-4 mb-4">
-                  <div className="p-3 bg-blue-500/10 rounded-xl group-hover:bg-blue-500/20 transition-colors flex-shrink-0">
+                  <div className="p-3 bg-blue-500/10 rounded-xl group-hover:bg-blue-500/20 transition-colors shrink-0">
                     <item.icon className="text-blue-400" size={28} />
                   </div>
                   <div className="flex-1">
@@ -132,7 +132,7 @@ export function Growth() {
                 className="p-6 bg-slate-800/50 border border-slate-700/50 rounded-2xl hover:border-purple-400/50 transition-all group"
               >
                 <div className="flex items-start gap-3">
-                  <span className="w-2 h-2 bg-purple-400 rounded-full mt-2 flex-shrink-0"></span>
+                  <span className="w-2 h-2 bg-purple-400 rounded-full mt-2 shrink-0"></span>
                   <p className="text-slate-200 font-medium group-hover:text-purple-400 transition-colors">
                     {item.title}
                   </p>
