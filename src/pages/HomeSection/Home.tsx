@@ -123,7 +123,7 @@ const Home = () => {
                 <Linkedin />
               </a>
               <a
-                href="mailto:kornkung_080@hotmail.com"
+                href="mailto:suksan.dev.work@gmail.com"
                 className="p-3 border border-slate-700 hover:border-blue-400 rounded-lg text-slate-400 hover:text-blue-400 transition-all hover:scale-110"
               >
                 <Mail size={24} />
