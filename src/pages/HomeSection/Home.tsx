@@ -1,7 +1,7 @@
 import Github from "@/components/icons/Github";
 import Linkedin from "@/components/icons/Linkedin";
 import { Button } from "@/components/ui/button";
-import profileImage from "@/assets/meeiei.png";
+import profileImage from "@/assets/mypic.jpg";
 import resumePdf from "@/assets/RESUME_SUKSAN_MAHANIYOM.pdf";
 import { ArrowRight, Download, Mail } from "lucide-react";
 import { motion } from "motion/react";
@@ -30,8 +30,9 @@ const Home = () => {
                 <img
                   src={profileImage}
                   alt="Suksan portrait"
-                  className="w-full h-full rounded-full object-cover border border-slate-700 brightness-70"
+                  className="w-full h-full rounded-full object-cover border border-slate-700 filter-[contrast(1.08)_saturate(1.12)_brightness(0.96)]"
                 />
+                <div className="pointer-events-none absolute inset-1 rounded-full bg-linear-to-br from-blue-500/14 via-transparent to-violet-500/14 mix-blend-screen" />
               </div>
               <div className="absolute -inset-3 rounded-full border border-blue-400/20" />
             </div>

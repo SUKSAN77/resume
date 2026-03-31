@@ -20,7 +20,7 @@ export function ContractPage() {
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
             Let&apos;s Connect
           </h2>
-          <div className="w-16 h-px bg-slate-700 mx-auto mb-6" />
+          <div className="w-20 h-1 bg-linear-to-r from-blue-400 to-purple-400 mx-auto mb-4" />
           <p className="text-slate-300 text-base md:text-lg max-w-2xl mx-auto">
             Got a project in mind or just want to chat about tech? Feel free to
             reach out!
