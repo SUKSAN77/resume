@@ -1,73 +1,73 @@
-# React + TypeScript + Vite
+# SUKSAN.dev — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website for **Suksan Mahaniyom**, a fourth-year Computer Science student at Ramkhamhaeng University and self-taught Full-Stack Developer.
 
-Currently, two official plugins are available:
+🌐 **Live**: [suksan.dev](https://suksan.dev) *(or update with your actual URL)*
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Smooth scroll single-page layout with 6 sections: Home, About, Tech Stack, Projects, Growth & Learning, Contact
+- Project detail page (`/projects/inspection-system`)
+- Responsive design with mobile-friendly navigation
+- Motion animations powered by Framer Motion (`motion/react`)
+- Dark theme with glassmorphism-inspired cards
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🏗️ Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+| Category | Tech |
+|---|---|
+| Framework | React 19 + TypeScript |
+| Bundler | Vite 7 |
+| Styling | Tailwind CSS v4 + shadcn/ui |
+| Animation | Motion (Framer Motion) |
+| Routing | React Router DOM v7 |
+| Font | JetBrains Mono Variable |
+| Icons | Lucide React + Phosphor Icons |
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🚀 Getting Started
+
+```bash
+# Install dependencies
+pnpm install
+
+# Start dev server
+pnpm dev
+
+# Build for production
+pnpm build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 📁 Project Structure
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+src/
+├── assets/             # Images and PDF resume
+├── components/
+│   ├── icons/          # Custom SVG icon components
+│   ├── layout/         # Navbar
+│   └── ui/             # shadcn Button, Card
+├── pages/
+│   ├── HomeSection/
+│   ├── AboutSection/
+│   ├── TechStackSection/
+│   ├── ProjectsSection/
+│   ├── GrowthSection/
+│   └── ContractSection/   # Contact section
+└── lib/
+```
+
+---
+
+## 📬 Contact
+
+- **Email**: suksan.dev.work@gmail.com
+- **GitHub**: [github.com/SUKSAN77](https://github.com/SUKSAN77)
+- **LinkedIn**: [linkedin.com/in/suksan-mahaniyom](https://www.linkedin.com/in/suksan-mahaniyom/)

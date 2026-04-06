@@ -2,7 +2,7 @@ import "./App.css";
 import { Route, Routes } from "react-router-dom";
 import Navbar from "./components/layout/Navbar";
 import About from "./pages/AboutSection/About";
-import { ContractPage } from "./pages/ContractSection/Contract";
+import { ContactPage } from "./pages/ContractSection/Contract";
 import { InspectionSystemPage } from "./pages/ProjectsSection/InspectionSystemPage";
 import { Projects } from "./pages/ProjectsSection/Projects";
 import { TechStack } from "./pages/TechStackSection/TechStack";
@@ -19,7 +19,7 @@ function PortfolioHome() {
         <TechStack />
         <Projects />
         <Growth />
-        <ContractPage />
+        <ContactPage />
       </main>
     </div>
   );

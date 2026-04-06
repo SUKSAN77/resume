@@ -16,7 +16,6 @@ export type Project = {
   demoUrl?: string;
   buttonLabel?: string;
   moreUrl?: string;
-  buttonMoreUrl?: string;
   buttonMoreLabel?: string;
   isBlankDemo?: boolean;
 };

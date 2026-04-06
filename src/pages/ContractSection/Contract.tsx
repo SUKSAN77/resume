@@ -3,10 +3,10 @@ import { motion } from "motion/react";
 import GithubIcon from "../../components/icons/Github";
 import LinkedinIcon from "../../components/icons/Linkedin";
 
-export function ContractPage() {
+export function ContactPage() {
   return (
     <section
-      id="contract"
+      id="contact"
       className="px-4 py-16 sm:px-6 lg:px-8 lg:min-h-screen lg:flex lg:items-center bg-slate-900/50"
     >
       <div className="max-w-4xl mx-auto w-full">

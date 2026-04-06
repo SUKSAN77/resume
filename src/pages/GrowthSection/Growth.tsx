@@ -41,7 +41,7 @@ export function Growth() {
       icon: TrendingUp,
     },
     {
-      title: "Restuarant QR Code Ordering System and Management System",
+      title: "Restaurant QR Code Ordering System and Management System",
       icon: BarChart3,
     },
     {

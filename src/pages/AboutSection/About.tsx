@@ -105,9 +105,7 @@ export function About() {
                   <div className="w-px h-full bg-slate-700 mt-2" />
                 </div>
                 <div>
-                  <div className="text-purple-400 font-semibold">
-                    System Designer
-                  </div>
+                  <div className="text-purple-400 font-semibold">System Designer</div>
                   <div className="text-slate-400 text-sm">
                     Learned to think in architectures
                   </div>
@@ -118,9 +116,7 @@ export function About() {
                   <div className="w-3 h-3 bg-blue-400 rounded-full" />
                 </div>
                 <div>
-                  <div className="text-blue-400 font-semibold">
-                    Full-Stack Builder
-                  </div>
+                  <div className="text-blue-400 font-semibold">Full-Stack Builder</div>
                   <div className="text-slate-400 text-sm">
                     Building production-ready systems
                   </div>
