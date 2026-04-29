@@ -1,7 +1,8 @@
 import Github from "@/components/icons/Github";
 import Linkedin from "@/components/icons/Linkedin";
 import { Button } from "@/components/ui/button";
-import profileImage from "@/assets/mypic.jpg";
+import { FadeIn } from "@/components/ui/motion";
+import profileImage from "@/assets/mypic2.jpg";
 import resumePdf from "@/assets/RESUME_SUKSAN_MAHANIYOM.pdf";
 import { ArrowRight, Download, Mail } from "lucide-react";
 import { motion } from "motion/react";
@@ -19,10 +20,9 @@ const Home = () => {
       <AnimateBackground />
       <section className="min-h-screen flex items-center justify-center relative overflow-hidden px-4 pt-20 sm:px-6 lg:px-8">
         <div className=" max-w-7xl grid lg:grid-cols-[420px_1fr] gap-10 lg:gap-16 items-center justify-center">
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ delay: 0.2, duration: 0.6 }}
+          <FadeIn
+            direction="left"
+            delay={0.2}
             className="flex justify-center lg:justify-start"
           >
             <div className="relative">
@@ -30,25 +30,24 @@ const Home = () => {
                 <img
                   src={profileImage}
                   alt="Suksan portrait"
-                  className="w-full h-full rounded-full object-cover border border-slate-700 filter-[contrast(1.08)_saturate(1.12)_brightness(0.96)]"
+                  className="w-full h-full rounded-full object-cover object-[50%_80%] border border-slate-700"
                 />
                 <div className="pointer-events-none absolute inset-1 rounded-full bg-linear-to-br from-blue-500/14 via-transparent to-violet-500/14 mix-blend-screen" />
               </div>
               <div className="absolute -inset-3 rounded-full border border-blue-400/20" />
             </div>
-          </motion.div>
+          </FadeIn>
 
           <div className="space-y-6 flex flex-col">
             <div>
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.2 }}
+              <FadeIn
+                delay={0.2}
                 className="text-blue-400 text-base sm:text-xl mb-4 flex items-center gap-2"
               >
                 <span className="w-12 h-px bg-blue-400" />
                 Hi, I&apos;m SUKSAN M.
-              </motion.div>
+              </FadeIn>
+              {/* Keep as motion.h1 for semantic HTML / SEO */}
               <motion.h1
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -67,25 +66,16 @@ const Home = () => {
               </motion.h1>
             </div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.4 }}
-            >
+            <FadeIn delay={0.4}>
               <p className="text-white/80 max-w-2xl text-sm sm:text-base">
                 {`I'm a fourth-year Computer Science student at Ramkhamhaeng
                 University and a self-taught full-stack developer. I build
                 real-world applications using React and backend technologies,
                 focusing on practical solutions.`}
               </p>
-            </motion.div>
+            </FadeIn>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.6 }}
-              className="flex flex-wrap gap-4"
-            >
+            <FadeIn delay={0.6} className="flex flex-wrap gap-4">
               <Button
                 onClick={scrollToProjects}
                 className="px-6 py-3 bg-blue-500 hover:bg-blue-600 text-white rounded-lg flex items-center gap-2 transition-all hover:scale-105 cursor-pointer"
@@ -99,14 +89,9 @@ const Home = () => {
                   Download Resume
                 </a>
               </Button>
-            </motion.div>
+            </FadeIn>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.7 }}
-              className="flex flex-wrap gap-4"
-            >
+            <FadeIn delay={0.7} className="flex flex-wrap gap-4">
               <a
                 href="https://github.com/SUKSAN77"
                 target="_blank"
@@ -129,7 +114,7 @@ const Home = () => {
               >
                 <Mail size={24} />
               </a>
-            </motion.div>
+            </FadeIn>
           </div>
         </div>
       </section>

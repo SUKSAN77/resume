@@ -1,5 +1,5 @@
 import { Mail, MapPin } from "lucide-react";
-import { motion } from "motion/react";
+import { FadeInView } from "@/components/ui/motion";
 import GithubIcon from "../../components/icons/Github";
 import LinkedinIcon from "../../components/icons/Linkedin";
 
@@ -10,13 +10,7 @@ export function ContactPage() {
       className="px-4 py-16 sm:px-6 lg:px-8 lg:min-h-screen lg:flex lg:items-center bg-slate-900/50"
     >
       <div className="max-w-4xl mx-auto w-full">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="text-center"
-        >
+        <FadeInView className="text-center">
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-white">
             Let&apos;s Connect
           </h2>
@@ -25,13 +19,12 @@ export function ContactPage() {
             Got a project in mind or just want to chat about tech? Feel free to
             reach out!
           </p>
-        </motion.div>
+        </FadeInView>
 
-        <motion.section
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
+        <FadeInView
+          delay={0.2}
+          distance={24}
+          duration={0.5}
           className="mt-12 rounded-2xl border border-slate-800 bg-slate-900/40 p-6 md:p-8"
         >
           <header className="mb-8">
@@ -93,7 +86,7 @@ export function ContactPage() {
               </div>
             </a>
           </div>
-        </motion.section>
+        </FadeInView>
       </div>
     </section>
   );

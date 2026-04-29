@@ -29,7 +29,10 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<PortfolioHome />} />
-      <Route path="/projects/inspection-system" element={<InspectionSystemPage />} />
+      <Route
+        path="/projects/inspection-system"
+        element={<InspectionSystemPage />}
+      />
     </Routes>
   );
 }

@@ -1,4 +1,4 @@
-import { motion } from "motion/react";
+import { FadeInView } from "@/components/ui/motion";
 import {
   BookOpen,
   Zap,
@@ -53,43 +53,31 @@ export function Growth() {
   return (
     <section id="growth" className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-950">
       <div className="max-w-6xl mx-auto">
-        {/* Section Header */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-        >
+        <FadeInView>
           <h2 className="text-4xl md:text-5xl font-bold mb-4 text-center">
-            Growth & Learning
+            Growth &amp; Learning
           </h2>
           <div className="w-20 h-1 bg-linear-to-r from-blue-400 to-purple-400 mx-auto mb-4" />
           <p className="text-center text-slate-400 mb-12 max-w-2xl mx-auto">
             Constantly evolving my skills and exploring new technologies
           </p>
-        </motion.div>
+        </FadeInView>
 
         {/* Currently Learning */}
         <div className="mb-16">
-          <motion.h3
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="text-2xl font-bold mb-8 flex items-center gap-3"
-          >
-            <span className="w-2 h-2 bg-blue-400 rounded-full inline-block"></span>
-            Currently Learning
-          </motion.h3>
+          <FadeInView direction="left" delay={0.1}>
+            <h3 className="text-2xl font-bold mb-8 flex items-center gap-3">
+              <span className="w-2 h-2 bg-blue-400 rounded-full inline-block" />
+              Currently Learning
+            </h3>
+          </FadeInView>
 
           <div className="grid md:grid-cols-2 gap-6">
             {learningItems.map((item, index) => (
-              <motion.div
+              <FadeInView
                 key={item.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.2 + index * 0.1 }}
+                delay={0.2 + index * 0.1}
+                distance={20}
                 className="p-6 bg-slate-800/50 border border-slate-700/50 rounded-2xl hover:border-blue-400/50 transition-all group"
               >
                 <div className="flex items-start gap-4 mb-4">
@@ -103,41 +91,35 @@ export function Growth() {
                     <p className="text-slate-400 text-sm">{item.description}</p>
                   </div>
                 </div>
-              </motion.div>
+              </FadeInView>
             ))}
           </div>
         </div>
 
         {/* Currently Building */}
         <div>
-          <motion.h3
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.3 }}
-            className="text-2xl font-bold mb-8 flex items-center gap-3"
-          >
-            <span className="w-2 h-2 bg-purple-400 rounded-full inline-block"></span>
-            Currently Building
-          </motion.h3>
+          <FadeInView direction="left" delay={0.3}>
+            <h3 className="text-2xl font-bold mb-8 flex items-center gap-3">
+              <span className="w-2 h-2 bg-purple-400 rounded-full inline-block" />
+              Currently Building
+            </h3>
+          </FadeInView>
 
           <div className="grid md:grid-cols-3 gap-6">
             {buildingItems.map((item, index) => (
-              <motion.div
+              <FadeInView
                 key={item.title}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.4 + index * 0.1 }}
+                delay={0.4 + index * 0.1}
+                distance={20}
                 className="p-6 bg-slate-800/50 border border-slate-700/50 rounded-2xl hover:border-purple-400/50 transition-all group"
               >
                 <div className="flex items-start gap-3">
-                  <span className="w-2 h-2 bg-purple-400 rounded-full mt-2 shrink-0"></span>
+                  <span className="w-2 h-2 bg-purple-400 rounded-full mt-2 shrink-0" />
                   <p className="text-slate-200 font-medium group-hover:text-purple-400 transition-colors">
                     {item.title}
                   </p>
                 </div>
-              </motion.div>
+              </FadeInView>
             ))}
           </div>
         </div>

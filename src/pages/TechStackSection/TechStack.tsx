@@ -1,4 +1,4 @@
-import { motion } from "motion/react";
+import { FadeInView } from "@/components/ui/motion";
 import TechMap from "./TechMap";
 
 export function TechStack() {
@@ -26,12 +26,7 @@ export function TechStack() {
   return (
     <section id="tech" className="py-20 px-4 sm:px-6 lg:px-8 bg-slate-950">
       <div className="max-w-6xl mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-        >
+        <FadeInView>
           <h2 className="text-4xl md:text-5xl font-bold mb-6 text-center">
             Tech Stack
           </h2>
@@ -39,23 +34,17 @@ export function TechStack() {
           <p className="text-center text-slate-400 mb-12 sm:mb-16 max-w-2xl mx-auto text-sm sm:text-base">
             Technologies I use to build robust, scalable applications
           </p>
-        </motion.div>
+        </FadeInView>
 
         <div className="space-y-12">
           {Object.entries(techStack).map(([category, techs], categoryIndex) => (
-            <motion.div
-              key={category}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6, delay: categoryIndex * 0.1 }}
-            >
+            <FadeInView key={category} delay={categoryIndex * 0.1}>
               <TechMap
                 category={category}
                 techs={techs}
                 categoryIndex={categoryIndex}
               />
-            </motion.div>
+            </FadeInView>
           ))}
         </div>
       </div>

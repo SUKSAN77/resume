@@ -1,4 +1,4 @@
-import { motion } from "motion/react";
+import { FadeInView } from "@/components/ui/motion";
 import { ProjectCard, type Project } from "./ProjectCard";
 
 const projects: Project[] = [
@@ -62,13 +62,7 @@ export function Projects() {
       className="px-4 py-16 sm:px-6 lg:px-8 lg:min-h-screen lg:flex lg:items-center bg-slate-900/50"
     >
       <div className="max-w-6xl mx-auto w-full">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mb-10"
-        >
+        <FadeInView className="mb-10">
           <h2 className="text-4xl md:text-5xl font-bold text-center mb-6">
             My Experience in Projects
           </h2>
@@ -78,7 +72,7 @@ export function Projects() {
             in software development, design patterns, and full-stack
             architecture.
           </p>
-        </motion.div>
+        </FadeInView>
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
           {projects.map((project, index) => (
