@@ -3,6 +3,7 @@ name: Deploy Static Site (pnpm)
 on:
   push:
     branches: ["main"] # เปลี่ยนเป็นชื่อ branch หลักของคุณ (เช่น master)
+  workflow_dispatch: # สั่งรัน deploy เองได้จากหน้า Actions หรือ gh workflow run
 
 # กำหนดสิทธิ์ให้ Action สามารถเขียนข้อมูลลง GitHub Pages ได้
 permissions:
